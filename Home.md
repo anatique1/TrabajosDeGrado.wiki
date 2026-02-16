@@ -3,5 +3,7 @@ Plataforma de Trabajos de grado universitaria
 ### El equipo está compuesto por: 
 |Nombre | Código | Correo |
 |----|----|---|
-|Ana María Tique | 2220241069 |ana.tique1@ |
-| Yaritxa Duarte | 2220241061 | yaritxa.duarte@|
+|Ana María Tique | 2220241069 |ana.tique1@estudiantesunibague.edu.co |
+| Yaritxa Duarte | 2220241061 | yaritxa.duarte@estudiantesunibague.edu.co |
+| Stephany Trujillo | 222241091 | stephany.trujillo@estudiantesunibague.edu.co | 
+| Luis Miguel Hernandez | 2220241018 | luis.hernandez@estudiantesunibague.edu.co | 
